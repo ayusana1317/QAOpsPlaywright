@@ -1,0 +1,12 @@
+[
+  'ADIDAS ORIGINAL',
+  'ZARA COAT 3',
+  'iphone 13 pro',
+  'Laptop',
+  'qwerty',
+  'Practice T-Shirt',
+  'Practice T-Shirt',
+  'Practice T-Shirt',
+  'Iphone'
+]
+order placed :   | 6b205d09e8731b3270d94e72 | 
