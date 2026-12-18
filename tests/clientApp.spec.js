@@ -79,7 +79,7 @@ test('Verify order placement', async ({page}) =>
    const orderIdDetails = await page.locator(".col-text").first().textContent(); 
    expect(orderId.includes(orderIdDetails)).toBeTruthy(); 
 
- //  await page.pause(); not required 
+ //  await page.pause();  not required  
 
 });
 
