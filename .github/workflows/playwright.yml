@@ -18,6 +18,8 @@ jobs:
     - uses: azure/login@v2
       with:
         creds: ${{ secrets.AZURE_CREDENTIALS }}
+    - name: Verify Azure authentication
+      run: az account show --query "{subscription:id, tenant:tenantId, user:user}" -o json
     - name: Run Playwright tests
       env: 
         PLAYWRIGHT_SERVICE_URL: ${{ vars.PLAYWRIGHT_SERVICE_URL }}
